@@ -1,0 +1,9 @@
+=== DAFTAR DATA MAHASISWA ===
+1. 202512001 - Andi Pratama (Teknik Informatika) | IPK: 3.75
+2. 202512002 - Sari Wulandari (Sistem Informasi) | IPK: 3.92
+3. 202512003 - Budi Santoso (Teknik Informatika) | IPK: 3.40
+4. 202512004 - Citra Lestari (Manajemen) | IPK: 3.85
+5. 202512005 - Dimas Saputra (Sistem Informasi) | IPK: 3.32
+6. 202512006 - Eka Putri (Teknik Elektro) | IPK: 3.10
+7. 202512007 - Fajar Nugroho (Manajemen) | IPK: 3.55
+8. 202512008 - Gita Permata (Teknik Informatika) | IPK: 3.92
